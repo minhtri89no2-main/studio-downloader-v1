@@ -1,0 +1,6 @@
+{
+  "name": "Studio Downloader v1",
+  "description": "Video download, transcribe, translate, and auto-dub tool for short-form content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
